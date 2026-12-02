@@ -1,0 +1,33 @@
+#teamPopup {
+    width: 800px;
+    max-width: 85vw;
+    max-height: 85vh;
+
+    padding: 20px;
+    border: 3px solid #000;
+    border-radius: 8px;
+
+    background: #fff;
+    overflow-y: auto;
+}
+
+#teamPopup::backdrop {
+    background: rgba(0, 0, 0, 0.4);
+}
+
+#closeTeamPopup {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.team-color-palette {
+    display: flex;
+    gap: 12px;
+}
+
+.team-color-swatch {
+    width: 60px;
+    height: 60px;
+    border: 2px solid #000;
+}
+

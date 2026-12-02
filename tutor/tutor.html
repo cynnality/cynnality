@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Tutor</title>
+
+        <!-- ======================== MONO FONTS ========================
+            CHIVO MONO 
+            ---- (monospaced // kinda playful ? serif) 
+
+            DM MONO 
+            ---- (monospaced, serif, gives digital feel - could be good replacement for v323)
+
+            JET BRAINS MONO 
+            ---- (monospaced, generally sans-serif. 
+            ---- want to use for all caps / titles / such things big bold (and oblique) style header feel)
+            ============================================================-->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:ital,wght@0,100..900;1,100..900&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
+    <!--=====================================================================================-->
+
+    <link rel="stylesheet" href="tutor.css" />
+</head>
+
+<body>
+    <main class="page-shell">
+        <header class="page-header">
+            <h1>Hi! I'm Caitlynn</h1>
+            <p>I am an independent tutor based in Jacksonville, Florida</p>
+        </header>
+
+        <button class="info-icon" data-popup="letterHelpPopup" type="button">
+            what is this?
+        </button>
+
+        <div id="letterHelpPopup" class="tooltip-popup hidden">
+            <div class="navi-topper">
+                <button class="close-pop" type="button"><p>×</p></button>
+            </div>
+
+            <div class="popup-content">
+                <h2>What is this?</h2>
+                <p>
+                    As an angsty teen in the early 2010s, I used Tumblr WAY too much(...if you don't know what that is... CONGRATULATIONS!).
+                    Tumblr let people send anonymous messages. And replies to messages could be sent privately or posted publicly. I loved this "system"!!! So this <em>post office</em>
+                    is my personal take on that sort of thing. 
+                </p>
+            </div>
+        </div>
+
+
+        <button class="info-icon" data-popup="letterSentPopup" type="button">
+            I sent a letter.. where did it go?
+        </button>
+
+        <div id="letterSentPopup" class="tooltip-popup hidden">
+            <div class="navi-topper">
+                <button class="close-pop" type="button"><p>×</p></button>
+            </div>
+
+            <div class="popup-content">
+                <h2>Where did it go?</h2>
+                <p> 
+                    Letters are automatically posted <a href="https://www.are.na/c-ynn/post-office_submissions" target="_blank">here on my are.na page!</a>
+                </p>
+
+            </div>
+        </div>
+
+
+        <button class="info-icon" data-popup="letterContextPopup" type="button" aria-label="How was this made?">
+            how was this made?
+        </button>
+
+        <div id="letterContextPopup" class="tooltip-popup hidden">
+            <div class="navi-topper">
+                <button class="close-pop" type="button"><p>×</p></button>
+            </div>
+
+            <div class="popup-content">
+                <h2>How was this made?</h2>
+                This <em>post office</em> is connected to <mark>Are.na</mark> - which is basically a social media platform for adults that used Tumblr as teenagers 
+                <br>
+                When you submit a letter, <a href="https://www.are.na/c-ynn/post-office_submissions" target="_blank">its delivered and stored here, on are.na</a>.
+                <br><br>
+                Created using <mark>Are.na's <u>API</u></mark></p>
+
+                <div class="breaker"></div>
+
+                <h2>What is an API???</h2>
+                <p> 
+                    <u>If you're wondering what an API is, so am I</u>! It's all still super vague to me
+                    <br>
+                    <br>
+                    I can't really explain what it is but I can explain what it allows me to do!
+                    <br>
+                    Without the API this page would <em>look</em> the same. You'd still be able to type a letter and click the "submit" button, but nothing would actually
+                    be submitted. Saving the contents of letters in this way essentially requires modifying this website's code. And browsers 
+                    (i.e., Chrome, Firefox, Safari, etc.) need <u>special permissions</u> to modify files/code on any website. 
+                    <br>
+                    So the API is basically a <em>contract</em> that tells the browser what it should and shouldn't do when you send a letter!
+                    
+                    
+                </p>
+
+            </div>
+        </div>
+
+    </main>
+
+    <script src="tutor.js"></script>
+</body>
+</html>

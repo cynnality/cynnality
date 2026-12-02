@@ -158,10 +158,12 @@ function getTeamCodeForRowYear(franchiseRow, year) {
   return foundTeam ? normalizeTeamCode(foundTeam.teamCode) : null;
 }
 
-function getRowDisplayName(franchiseRow) {
-  const latestTeamCode = franchiseRow.teamCodes[franchiseRow.teamCodes.length - 1];
+function getRowDefaultTeamCode(franchiseRow) {
+  return franchiseRow.teamCodes[franchiseRow.teamCodes.length - 1];
+}
 
-  return getTeamDisplayName(latestTeamCode);
+function getRowDisplayName(franchiseRow) {
+  return getTeamDisplayName(getRowDefaultTeamCode(franchiseRow));
 }
 
 /* ============================================================
@@ -202,10 +204,23 @@ function renderFranchiseRow(franchiseRow, years) {
   row.dataset.timelineGroupId = franchiseRow.timelineGroupId;
   row.dataset.franchiseId = franchiseRow.franchiseId;
 
-  const label = document.createElement("div");
+  const defaultTeamCode = getRowDefaultTeamCode(franchiseRow);
+  const defaultLabel = getRowDisplayName(franchiseRow);
+
+  const label = document.createElement("button");
+
+  label.type = "button";
   label.className = "timeline-team-label";
-  label.textContent = getRowDisplayName(franchiseRow);
-  label.dataset.defaultLabel = getRowDisplayName(franchiseRow);
+  label.textContent = defaultLabel;
+
+  label.dataset.defaultLabel = defaultLabel;
+  label.dataset.defaultTeamCode = defaultTeamCode;
+  label.dataset.teamCode = defaultTeamCode;
+
+  label.addEventListener("click", () => {
+    openTeamProfile(label.dataset.teamCode);
+  });
+
   row.appendChild(label);
 
   years.forEach(year => {
@@ -275,6 +290,10 @@ function resetView() {
     if (label.dataset.defaultLabel) {
       label.textContent = label.dataset.defaultLabel;
     }
+
+    if (label.dataset.defaultTeamCode) {
+      label.dataset.teamCode = label.dataset.defaultTeamCode;
+    }
   });
 }
 
@@ -327,10 +346,11 @@ function showYearView(year) {
 
       const teamCode = activeSquare.dataset.teamCode;
 
-      if (label && teamCode) {
-        label.textContent = getTeamDisplayName(teamCode);
-        label.classList.remove("is-muted");
-      }
+    if (label && teamCode) {
+      label.textContent = getTeamDisplayName(teamCode);
+      label.dataset.teamCode = teamCode;
+      label.classList.remove("is-muted");
+    }
     }
   });
 
