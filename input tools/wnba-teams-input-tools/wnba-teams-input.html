@@ -222,6 +222,133 @@ wnba_teams_history.json /////////// -> teams of the WNBA by year and team franch
                 <input id="courtAccent" placeholder="court accent color">
             </section>
 
+<!-- =========================================
+     TEAM LOGO COLLECTION
+     ========================================= -->
+
+<section class="panel input locked" id="teamLogosPanel">
+
+    <div class="panel-header">
+        <h2>Logo Collection</h2>
+
+        <label class="edit-toggle">
+            <input type="checkbox" class="edit-panel-toggle">
+            <span>Edit</span>
+        </label>
+    </div>
+
+    <div class="item">
+
+        <label>Mark type</label>
+
+        <div class="status-card-group two-options">
+
+            <label class="status-card">
+                <input type="radio"
+                       name="logoMarkType"
+                       value="main-mark">
+                <span>Main Mark</span>
+            </label>
+
+            <label class="status-card">
+                <input type="radio"
+                       name="logoMarkType"
+                       value="alt-mark">
+                <span>Alt Mark</span>
+            </label>
+
+        </div>
+
+        <label for="logoTitle">Logo title</label>
+        <input id="logoTitle"
+               placeholder="Original logo, alternate logo, etc.">
+
+        <label for="logoYear">Year (optional)</label>
+        <input id="logoYear"
+               placeholder="1997"
+               inputmode="numeric">
+
+    </div>
+
+    <div class="item">
+
+        <label for="logoFileName">Image file name</label>
+
+        <p class="brow">/team_popups/logos/</p>
+
+        <input id="logoFileName"
+               placeholder="team-logo-original">
+
+        <div class="status-card-group logo-file-types">
+
+            <label class="status-card">
+                <input type="radio" name="logoFileType" value=".jpg">
+                <span>.jpg</span>
+            </label>
+
+            <label class="status-card">
+                <input type="radio" name="logoFileType" value=".jpeg">
+                <span>.jpeg</span>
+            </label>
+
+            <label class="status-card">
+                <input type="radio" name="logoFileType" value=".png">
+                <span>.png</span>
+            </label>
+
+            <label class="status-card">
+                <input type="radio" name="logoFileType" value=".avif">
+                <span>.avif</span>
+            </label>
+
+            <label class="status-card">
+                <input type="radio" name="logoFileType" value=".svg">
+                <span>.svg</span>
+            </label>
+
+            <label class="status-card">
+                <input type="radio" name="logoFileType" value=".webp">
+                <span>.webp</span>
+            </label>
+
+        </div>
+
+        <label for="logoAlt">Alt text</label>
+        <input id="logoAlt"
+               placeholder="Description of the logo">
+
+        <label for="logoSourceLink">Source (optional)</label>
+        <textarea id="logoSourceLink"
+                  placeholder="Image source or attribution"></textarea>
+
+        <div class="collection-actions">
+
+            <button id="addLogoBtn" type="button">
+                Add Logo
+            </button>
+
+            <button id="saveLogoEditBtn" type="button" hidden>
+                Save Logo Edit
+            </button>
+
+            <button id="cancelLogoEditBtn" type="button" hidden>
+                Cancel Edit
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="sub-panel">
+
+        <h3>Logo Entries</h3>
+
+        <ul id="teamLogosList" class="collection-list"></ul>
+
+    </div>
+
+</section>
+
             <section class="panel input locked">
                 <div class="panel-header">
                     <h2>"Lineage"</h2>
@@ -259,20 +386,78 @@ wnba_teams_history.json /////////// -> teams of the WNBA by year and team franch
 
 
 
-            <section class="panel input locked">
-                <div class="panel-header">
-                    <h2>Meta</h2>
-                    <label class="edit-toggle">
-                        <input type="checkbox" class="edit-panel-toggle">
-                        <span>Edit</span>
-                    </label>
-                </div>
+<!-- =========================================
+     TEAM META
+     ========================================= -->
 
-                <label>
-                    <input type="checkbox" id="favorite">
-                    Favorite team
-                </label>
-            </section>
+<section class="panel input locked" id="teamMetaPanel">
+
+    <div class="panel-header">
+        <h2>Meta</h2>
+
+        <label class="edit-toggle">
+            <input type="checkbox" class="edit-panel-toggle">
+            <span>Edit</span>
+        </label>
+    </div>
+
+    <label>
+        <input type="checkbox" id="favorite">
+        Favorite team
+    </label>
+
+    <!-- General team notes -->
+
+    <div class="item">
+
+        <label for="teamNotes">Team Notes</label>
+
+        <textarea id="teamNotes"
+                  placeholder="General information, research notes, observations, etc."></textarea>
+
+    </div>
+
+    <!-- Team reference links -->
+
+    <div class="item">
+
+        <label for="teamLinkTitle">Reference title</label>
+
+        <input id="teamLinkTitle"
+               placeholder="Wikipedia, team history, etc.">
+
+        <label for="teamLinkUrl">Reference URL</label>
+
+        <input id="teamLinkUrl"
+               placeholder="https://">
+
+        <div class="collection-actions">
+
+            <button id="addTeamLinkBtn" type="button">
+                Add Link
+            </button>
+
+            <button id="saveTeamLinkEditBtn" type="button" hidden>
+                Save Link Edit
+            </button>
+
+            <button id="cancelTeamLinkEditBtn" type="button" hidden>
+                Cancel Edit
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="sub-panel">
+
+        <h3>Reference Links</h3>
+
+        <ul id="teamLinksList" class="collection-list"></ul>
+
+    </div>
+
+</section>
 
         </section>
 

@@ -336,3 +336,63 @@ li {
 .conditional-field {
   display: none;
 }
+
+/* =========================================
+   TEAM LOGO AND REFERENCE COLLECTIONS
+   ========================================= */
+
+.logo-file-types {
+    flex-wrap: wrap;
+}
+
+.collection-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.collection-list {
+    padding-left: 18px;
+    margin: 8px 0;
+}
+
+.collection-list li {
+    margin: 10px 0;
+    padding: 8px;
+    border-bottom: 1px dotted #111;
+    overflow-wrap: anywhere;
+}
+
+.collection-entry-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.collection-edit-btn {
+    background: #ffffff;
+    color: #111;
+}
+
+.collection-remove-btn {
+    background: #a32a2a;
+    color: #ffffff;
+}
+
+#teamLogosPanel .brow {
+    font-size: 0.8rem;
+    color: #3d3a3a;
+}
+
+#teamLogosPanel button:disabled,
+#teamMetaPanel button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+#teamLogosPanel button[hidden],
+#teamMetaPanel button[hidden] {
+    display: none;
+}

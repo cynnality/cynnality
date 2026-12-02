@@ -1,8 +1,8 @@
 :root {
-  --year-cell-size: 42px;
-  --timeline-cell-size: 32px;
+  --year-cell-size: 28px;
+  --timeline-cell-size: 16px;
   --team-label-width: 120px;
-  --timeline-gap: 8px;
+  --timeline-gap: 2px;
 }
 
 body {
@@ -85,7 +85,7 @@ body {
   border: 2px solid #000;
 
     font-family: inherit;
-    font-size: 16px;
+    font-size: 14px;
     font-weight: 600;
 }
 

@@ -273,62 +273,82 @@
         "favorite": false
       }
     },
-    "PHX_MERCURY": {
-      "teamCode": "PHX_MERCURY",
-      "franchiseId": "MERCURY_FRANCHISE",
-      "name": {
-        "full": "Phoenix Mercury",
-        "city": "Phoenix",
-        "mascot": "Mercury",
-        "short": "Mercury"
-      },
-      "status": {
-        "isActive": true,
-        "isOriginalTeam": true,
-        "founded": 1997,
-        "ended": null,
-        "endType": null
-      },
-      "league": {
-        "conference": "west"
-      },
-      "location": {
-        "market": "Phoenix",
-        "state": "Arizona",
-        "city": "Phoenix, Arizona",
-        "arena": "Footprint Center"
-      },
-      "branding": {
-        "slug": "phoenix-mercury",
-        "logo": {
-          "src": "/assets/logos-wnba/phoenix-mercury-logo.svg",
-          "alt": "Phoenix Mercury Logo"
-        },
-        "colors": {
-          "color1": "#6937AF",
-          "color2": "#CB6015",
-          "color3": "#B1B3B3"
-        },
-        "courtColors": {
-          "main": "#6937AF",
-          "lines": "#CB6015",
-          "accent": "#B1B3B3"
-        }
-      },
-      "history": {
-        "formerTeamCode": null,
-        "relocatedFrom": null,
-        "relocatedTo": null
-      },
-      "championshipYears": [
-        2007,
-        2009,
-        2014
-      ],
-      "meta": {
-        "favorite": true
-      }
+  "PHX_MERCURY": {
+    "teamCode": "PHX_MERCURY",
+    "franchiseId": "MERCURY_FRANCHISE",
+    "name": {
+      "full": "Phoenix Mercury",
+      "city": "Phoenix",
+      "mascot": "Mercury",
+      "short": "Mercury"
     },
+    "status": {
+      "isActive": true,
+      "isOriginalTeam": true,
+      "founded": 1997,
+      "ended": null,
+      "endType": null
+    },
+    "league": {
+      "conference": "west"
+    },
+    "location": {
+      "market": "Phoenix",
+      "state": "Arizona",
+      "city": "Phoenix, Arizona",
+      "arena": "Footprint Center"
+    },
+    "branding": {
+      "slug": "phoenix-mercury",
+      "logo": {
+        "src": "/assets/logos-wnba/phoenix-mercury-logo.svg",
+        "alt": "Phoenix Mercury Logo"
+      },
+      "colors": {
+        "color1": "#6937AF",
+        "color2": "#CB6015",
+        "color3": "#B1B3B3"
+      },
+      "courtColors": {
+        "main": "#6937AF",
+        "lines": "#CB6015",
+        "accent": "#B1B3B3"
+      },
+      "logos": [
+        {
+          "markType": "main-mark",
+          "title": "OG Logo",
+          "year": 1997,
+          "src": "/team_popups/logos/phx_mercury_test.webp",
+          "alt": "OG Phoenix Mercury Logo"
+        }
+      ]
+    },
+    "history": {
+      "formerTeamCode": null,
+      "relocatedFrom": null,
+      "relocatedTo": null
+    },
+    "championshipYears": [
+      2007,
+      2009,
+      2014
+    ],
+    "meta": {
+      "favorite": true,
+      "notes": "Cheryl Miller was head coach of the Mercury for the first WNBA season in 1997.\n            (reggie millr is her brother)",
+      "links": [
+        {
+          "title": "Wiki",
+          "url": "https://en.wikipedia.org/wiki/Phoenix_Mercury"
+        },
+        {
+          "title": "The Purple Palace (a nickname for the arena they play in)",
+          "url": "https://en.wikipedia.org/wiki/Mortgage_Matchup_Center"
+        }
+      ]
+    }
+  },
     "WAS_MYSTICS": {
       "teamCode": "WAS_MYSTICS",
       "franchiseId": "MYSTICS_FRANCHISE",
@@ -706,58 +726,70 @@
         "favorite": false
       }
     },
-    "CHA_STING": {
-      "teamCode": "CHA_STING",
-      "franchiseId": "STING_FRANCHISE",
-      "name": {
-        "full": "Charlotte Sting",
-        "city": "Charlotte",
-        "mascot": "Sting",
-        "short": "Sting"
-      },
-      "status": {
-        "isActive": false,
-        "isOriginalTeam": true,
-        "founded": 1997,
-        "ended": 2006,
-        "endType": "folded"
-      },
-      "league": {
-        "conference": "east"
-      },
-      "location": {
-        "market": "Charlotte",
-        "state": "North Carolina",
-        "city": "Charlotte",
-        "arena": null
-      },
-      "branding": {
-        "slug": "charlotte-sting",
-        "logo": {
-          "src": "/assets/logos-wnba/charlotte-sting-logo.svg",
-          "alt": "Charlotte Sting Logo"
-        },
-        "colors": {
-          "color1": "#00778B",
-          "color2": "#280071",
-          "color3": "#DC4405"
-        },
-        "courtColors": {
-          "main": "#00778B",
-          "lines": "#280071",
-          "accent": "#DC4405"
-        }
-      },
-      "history": {
-        "formerTeamCode": null,
-        "relocatedFrom": null,
-        "relocatedTo": null
-      },
-      "championshipYears": [],
-      "meta": {
-        "favorite": false
-      }
+  "CHA_STING": {
+    "teamCode": "CHA_STING",
+    "franchiseId": "STING_FRANCHISE",
+    "name": {
+      "full": "Charlotte Sting",
+      "city": "Charlotte",
+      "mascot": "Sting",
+      "short": "Sting"
     },
+    "status": {
+      "isActive": false,
+      "isOriginalTeam": true,
+      "founded": 1997,
+      "ended": 2006,
+      "endType": "folded"
+    },
+    "league": {
+      "conference": "east"
+    },
+    "location": {
+      "market": "Charlotte",
+      "state": "North Carolina",
+      "city": "Charlotte",
+      "arena": null
+    },
+    "branding": {
+      "slug": "charlotte-sting",
+      "logo": {
+        "src": "/assets/logos-wnba/charlotte-sting-logo.svg",
+        "alt": "Charlotte Sting Logo"
+      },
+      "colors": {
+        "color1": "#00778B",
+        "color2": "#280071",
+        "color3": "#DC4405"
+      },
+      "courtColors": {
+        "main": "#00778B",
+        "lines": "#280071",
+        "accent": "#DC4405"
+      },
+      "logos": [
+        {
+          "markType": "main-mark",
+          "title": "OG logo",
+          "year": 1997,
+          "src": "/team_popups/logos/CharlotteSting_og_logo.png",
+          "alt": "CHarlotte Sting OG logo",
+          "sourceLink": "CHA_STING WIKI page"
+        }
+      ]
+    },
+    "history": {
+      "formerTeamCode": null,
+      "relocatedFrom": null,
+      "relocatedTo": null
+    },
+    "championshipYears": [],
+    "meta": {
+      "favorite": false,
+      "notes": "",
+      "links": []
+    }
+  },
     "CLE_ROCKERS": {
       "teamCode": "CLE_ROCKERS",
       "franchiseId": "ROCKERS_FRANCHISE",
