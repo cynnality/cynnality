@@ -6,6 +6,9 @@ const teamPopupEl = document.getElementById("teamPopup");
 const teamPopupContentEl = document.getElementById("teamPopupContent");
 const closeTeamPopupBtn = document.getElementById("closeTeamPopup");
 
+// getting the teampopup name
+const teamPopupNameEl = document.getElementById("teamPopupName");
+
 
 /* ============================================================
    loading the corresponding teams popup page/info
@@ -30,8 +33,11 @@ async function loadTeamProfile(teamCode) {
 
 let teamPopupRequestId = 0;
 
-async function openTeamProfile(teamCode) {
+// getting the team code AND team name
+async function openTeamProfile(teamCode, teamName) {
   const requestId = ++teamPopupRequestId;
+
+  teamPopupNameEl.textContent = teamName || teamCode;
 
   teamPopupContentEl.textContent = "Loading...";
 

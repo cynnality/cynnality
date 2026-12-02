@@ -218,7 +218,10 @@ function renderFranchiseRow(franchiseRow, years) {
   label.dataset.teamCode = defaultTeamCode;
 
   label.addEventListener("click", () => {
-    openTeamProfile(label.dataset.teamCode);
+    openTeamProfile(
+      label.dataset.teamCode,
+      label.textContent
+    );
   });
 
   row.appendChild(label);
