@@ -292,7 +292,23 @@ function renderTeamLogosList() {
       renderTeamLogosList();
       updateJSONPreview();
     });
-}
+
+  // Add image previews to the rendered logo entries.
+
+  Array.from(teamLogosList.children).forEach((li, index) => {
+    const logo = teamLogos[index];
+
+    if (!logo?.src) return;
+
+    const img = document.createElement("img");
+
+    img.className = "logo-entry-preview";
+    img.src = logo.src;
+    img.alt = logo.alt || logo.title || "";
+
+    li.prepend(img);
+  });
+} 
 
 // =======================================================
 // Reference links: same add/edit/remove pattern
@@ -472,8 +488,15 @@ function buildTeamObject() {
   return { [teamObject.teamCode]: teamObject };
 }
 
+
 function updateJSONPreview() {
-  jsonPreview.textContent = JSON.stringify(buildTeamObject(), null, 2);
+  const formattedJSON = JSON.stringify(buildTeamObject(), null, 2);
+
+  jsonPreview.textContent = formattedJSON
+    .slice(2, -2)
+    .split("\n")
+    .map(line => line.replace(/^  /, ""))
+    .join("\n");
 }
 
 // =======================================================

@@ -5,60 +5,39 @@
     ================================================= -->
 
     <header class="team-profile-header">
-
-        <div class="team-profile-main-logo"
-             data-team-render="mainLogo">
-        </div>
-
-        <h1 data-team-field="name.full"></h1>
-
-        <p>
-            Est. <span data-team-field="status.founded"></span>
-        </p>
-
     </header>
-
 
     <!-- ================================================
          TEAM DETAILS
     ================================================= -->
 
-    <section class="team-profile-details">
-
-        <h2>Team Details</h2>
-
-        <dl>
-
-            <dt>Location</dt>
-            <dd data-team-field="location.city"></dd>
-
-            <dt>Market</dt>
-            <dd data-team-field="location.market"></dd>
-
-            <dt>Conference</dt>
-            <dd data-team-field="league.conference"></dd>
-
-            <dt>Arena</dt>
-            <dd data-team-field="location.arena"></dd>
-
-            <dt>Founded</dt>
-            <dd data-team-field="status.founded"></dd>
-
-        </dl>
-
-    </section>
-
+     <section class="team-profile-details">
+          <dl>
+               <div>
+                    <dt>Location</dt>
+                    <dd data-team-field="location.city"></dd>
+               </div>
+               <div>
+                    <dt>Conference</dt>
+                    <dd data-team-field="league.conference"></dd>
+               </div>
+               <div>
+                    <dt>Arena</dt>
+                    <dd data-team-field="location.arena"></dd>
+               </div>
+               <div>
+                    <dt>Founded</dt>
+                    <dd data-team-field="status.founded"></dd>
+               </div>
+          </dl>
+     </section>
 
     <!-- ================================================
          TEAM HISTORY (MANUALLY AUTHORED)
     ================================================= -->
 
     <section class="team-profile-history">
-
-
-
     </section>
-
 
     <!-- ================================================
          LOGO HISTORY
@@ -91,6 +70,14 @@
 
 
     <!-- ================================================
+         COURT COLORS
+    ================================================= -->
+
+    <section class="team-profile-court-colors">
+    </section>
+
+
+    <!-- ================================================
          CHAMPIONSHIPS
     ================================================= -->
 
@@ -106,32 +93,35 @@
 
 
     <!-- ================================================
+         NOTABLE PLAYERS (MANUALLY AUTHORED)
+    ================================================= -->
+    <section class="team-profile-players">
+    </section>
+
+    <!-- ================================================
+         NOTABLE COACHES (MANUALLY AUTHORED)
+    ================================================= -->
+    <section class="team-profile-coaches">
+    </section>
+
+    <!-- ================================================
          NOTES FROM JSON
     ================================================= -->
-
     <section class="team-profile-notes">
-
         <h2>Notes</h2>
-
         <div class="team-notes"
              data-team-field="meta.notes">
         </div>
-
     </section>
-
 
     <!-- ================================================
          LINKS FROM JSON
     ================================================= -->
-
     <section class="team-profile-links">
-
         <h2>Links</h2>
-
         <div class="team-links"
              data-team-render="links">
         </div>
-
     </section>
 
 </div>

@@ -1,192 +1,127 @@
 <div class="team-profile">
 
     <!-- ================================================
+         TEAM HEADER
+    ================================================= -->
+
+    <header class="team-profile-header">
+    </header>
+
+    <!-- ================================================
          TEAM DETAILS
     ================================================= -->
 
-    <section class="team-profile-details">
-
-        <dl>
-
-            <dt>Brooklyn, New York</dt>
-            <dd>Barclays Center</dd>
-
-            <dt>OG TEAM</dt>
-            <dd>1997</dd>
-
-            <dt>conference</dt>
-            <dd>east</dd>
-
-        </dl>
-
-    </section>
-
+     <section class="team-profile-details">
+          <dl>
+               <div>
+                    <dt>Location</dt>
+                    <dd data-team-field="location.city"></dd>
+               </div>
+               <div>
+                    <dt>Conference</dt>
+                    <dd data-team-field="league.conference"></dd>
+               </div>
+               <div>
+                    <dt>Arena</dt>
+                    <dd data-team-field="location.arena"></dd>
+               </div>
+               <div>
+                    <dt>Founded</dt>
+                    <dd data-team-field="status.founded"></dd>
+               </div>
+          </dl>
+     </section>
 
     <!-- ================================================
-         TEAM HISTORY
+         TEAM HISTORY (MANUALLY AUTHORED)
     ================================================= -->
 
     <section class="team-profile-history">
-
-        <!-- <h2>Team History</h2> -->
-
-
     </section>
-
 
     <!-- ================================================
          LOGO HISTORY
     ================================================= -->
 
-<section class="team-profile-logos">
+    <section class="team-profile-logos">
 
-        <div class="team-color-palette">
-            <div class="team-color-entry">
-                <div class="team-color-swatch"
+        <h2>Logo History</h2>
 
-                     style="background-color: #6ECEB2;">
-
-                </div>
-                <p>Seafoam</p>
-                <p>#6ECEB2</p>
-            </div>
-
-            <div class="team-color-entry">
-                <div class="team-color-swatch"
-
-                     style="background-color: #FF671F;">
-
-                </div>
-                <p>Orange</p>
-                <p>#FF6720</p>
-            </div>
-
-            <div class="team-color-entry">
-                <div class="team-color-swatch"
-
-                     style="background-color: #003DA5;">
-
-                </div>
-                <p>Blue</p>
-                <p>#003DA5</p>
-
-            </div>
+        <div class="team-logo-history"
+             data-team-render="logos">
         </div>
 
-    <div class="team-logo-history">
-
-        <div class="team-logo-entry">
-            <h3>Original Logo</h3>
-             <p>1997 – 2019</p>
-            <img
-                class="team-logo main-mark"
-                src="/team_popups/logos/new-york-liberty-logo.svg"
-                alt="New York Liberty original logo"
-            >
-        </div>
-
-        <div class="team-logo-entry alt-mark">
-            <p>OG alt logo</p>
-            <img
-                class="team-logo"
-                src="/team_popups/logos/nyl_lib_og_alt_logo.webp"
-                alt="New York Liberty Orignal Alternate Logo"
-            >
-
-        </div>
-
-        <div class="team-logo-entry">
-            <h3>Updated Logo</h3>
-             <p>2020 - Present</p>
-            <img
-                class="team-logo main-mark"
-                src="/team_popups/logos/nyl_liberty_up_logo.webp"
-                alt="2020 Updated Logo (current)"
-                style="width: 400px;"
-            >
-
-
-        </div>
-        <div class="team-logo-entry alt-mark">
-            <p>Updated alt logo</p>
-            <img
-                class="team-logo"
-                src="/team_popups/logos/nyl_liberty_up_alt_logo.webp"
-                alt="2020 Updated Alternate Logo (current)"
-            >
-
-        </div>
-
-        <div class="team-logo-entry alt-mark">
-            <p>#2 Updated Alt Logo</p>
-            <img
-                class="team-logo"
-                src="/team_popups/logos/nyl_liberty_up_alt_logo2.webp"
-                alt="2020 Updated Alternate Logo #2 (current)"
-            >
-
-
-        </div>
-
-    </div>
-
-</section>
+    </section>
 
 
     <!-- ================================================
          TEAM COLORS
     ================================================= -->
 
+    <section class="team-profile-colors">
 
-    <!-- ================================================
-         NOTABLE PLAYERS
-    ================================================= -->
+        <h2>Team Colors</h2>
 
-<!--     <section class="team-profile-players">
+        <div class="team-color-palette"
+             data-team-render="colors">
+        </div>
 
-        <h2>Notable Players (if needed)</h2>
-
-        <ul>
-            <li>NAME NAME</li>
-        </ul>
-
-    </section> -->
+    </section>
 
 
     <!-- ================================================
-         NOTABLE COACHES
+         COURT COLORS
     ================================================= -->
 
-<!--     <section class="team-profile-coaches">
-
-        <h2>Coaches (?)</h2>
-
-        <ul>
-            <li>NAME NAME</li>
-        </ul>
-    </section> -->
+    <section class="team-profile-court-colors">
+    </section>
 
 
     <!-- ================================================
-         ADDITIONAL INFORMATION
+         CHAMPIONSHIPS
     ================================================= -->
 
-    <section class="team-profile-additional">
+    <section class="team-profile-championships">
 
-        <h2>Additional Info</h2>
+        <h2>Championships</h2>
 
-        <p>
-            <a href="https://en.wikipedia.org/wiki/New_York_Liberty" target="_blank">
-                Liberty Wikipedia
-            </a>
-        </p>
+        <div class="team-championship-years"
+             data-team-render="championshipYears">
+        </div>
 
-        <p>
-            <a href="https://en.wikipedia.org/wiki/Bill_Laimbeer" target="_blank">
-                bill laimbeer as coach 2013-2017
-            </a>
-        </p>
+    </section>
 
+
+    <!-- ================================================
+         NOTABLE PLAYERS (MANUALLY AUTHORED)
+    ================================================= -->
+    <section class="team-profile-players">
+    </section>
+
+    <!-- ================================================
+         NOTABLE COACHES (MANUALLY AUTHORED)
+    ================================================= -->
+    <section class="team-profile-coaches">
+    </section>
+
+    <!-- ================================================
+         NOTES FROM JSON
+    ================================================= -->
+    <section class="team-profile-notes">
+        <h2>Notes</h2>
+        <div class="team-notes"
+             data-team-field="meta.notes">
+        </div>
+    </section>
+
+    <!-- ================================================
+         LINKS FROM JSON
+    ================================================= -->
+    <section class="team-profile-links">
+        <h2>Links</h2>
+        <div class="team-links"
+             data-team-render="links">
+        </div>
     </section>
 
 </div>

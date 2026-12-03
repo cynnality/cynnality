@@ -202,7 +202,37 @@
           "main": "#6ECEB2",
           "lines": "#FF6720",
           "accent": "#003DA5"
-        }
+        },
+        "logos": [
+          {
+            "markType": "main-mark",
+            "title": "Original Logo",
+            "year": 1997,
+            "src": "/team_popups/logos/new-york-liberty-logo.svg",
+            "alt": "Original logo of the New York Liberty"
+          },
+          {
+            "markType": "alt-mark",
+            "title": "OG alt logo",
+            "year": 1997,
+            "src": "/team_popups/logos/nyl_lib_og_alt_logo.webp",
+            "alt": "Original alt logo for the New York Liberty"
+          },
+          {
+            "markType": "main-mark",
+            "title": "Updated Logo",
+            "year": 2020,
+            "src": "/team_popups/logos/nyl_liberty_up_logo.webp",
+            "alt": "Updated Logo for the 2020 New York Liberty"
+          },
+          {
+            "markType": "alt-mark",
+            "title": "Updated Alt Logo",
+            "year": 2020,
+            "src": "/team_popups/logos/nyl_liberty_up_alt_logo.webp",
+            "alt": "Updated alt logo for the 2020 New York Liberty"
+          }
+        ]
       },
       "history": {
         "formerTeamCode": null,
@@ -213,7 +243,14 @@
         2024
       ],
       "meta": {
-        "favorite": false
+        "favorite": false,
+        "notes": "",
+        "links": [
+          {
+            "title": "New York Liberty Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/New_York_Liberty"
+          }
+        ]
       }
     },
     "MIN_LYNX": {
@@ -273,82 +310,109 @@
         "favorite": false
       }
     },
-  "PHX_MERCURY": {
-    "teamCode": "PHX_MERCURY",
-    "franchiseId": "MERCURY_FRANCHISE",
-    "name": {
-      "full": "Phoenix Mercury",
-      "city": "Phoenix",
-      "mascot": "Mercury",
-      "short": "Mercury"
-    },
-    "status": {
-      "isActive": true,
-      "isOriginalTeam": true,
-      "founded": 1997,
-      "ended": null,
-      "endType": null
-    },
-    "league": {
-      "conference": "west"
-    },
-    "location": {
-      "market": "Phoenix",
-      "state": "Arizona",
-      "city": "Phoenix, Arizona",
-      "arena": "Footprint Center"
-    },
-    "branding": {
-      "slug": "phoenix-mercury",
-      "logo": {
-        "src": "/assets/logos-wnba/phoenix-mercury-logo.svg",
-        "alt": "Phoenix Mercury Logo"
+    "PHX_MERCURY": {
+      "teamCode": "PHX_MERCURY",
+      "franchiseId": "MERCURY_FRANCHISE",
+      "name": {
+        "full": "Phoenix Mercury",
+        "city": "Phoenix",
+        "mascot": "Mercury",
+        "short": "Mercury"
       },
-      "colors": {
-        "color1": "#6937AF",
-        "color2": "#CB6015",
-        "color3": "#B1B3B3"
+      "status": {
+        "isActive": true,
+        "isOriginalTeam": true,
+        "founded": 1997,
+        "ended": null,
+        "endType": null
       },
-      "courtColors": {
-        "main": "#6937AF",
-        "lines": "#CB6015",
-        "accent": "#B1B3B3"
+      "league": {
+        "conference": "west"
       },
-      "logos": [
-        {
-          "markType": "main-mark",
-          "title": "OG Logo",
-          "year": 1997,
-          "src": "/team_popups/logos/phx_mercury_test.webp",
-          "alt": "OG Phoenix Mercury Logo"
-        }
-      ]
-    },
-    "history": {
-      "formerTeamCode": null,
-      "relocatedFrom": null,
-      "relocatedTo": null
-    },
-    "championshipYears": [
-      2007,
-      2009,
-      2014
-    ],
-    "meta": {
-      "favorite": true,
-      "notes": "Cheryl Miller was head coach of the Mercury for the first WNBA season in 1997.\n            (reggie millr is her brother)",
-      "links": [
-        {
-          "title": "Wiki",
-          "url": "https://en.wikipedia.org/wiki/Phoenix_Mercury"
+      "location": {
+        "market": "Phoenix",
+        "state": "Arizona",
+        "city": "Phoenix, Arizona",
+        "arena": "Footprint Center"
+      },
+      "branding": {
+        "slug": "phoenix-mercury",
+        "logo": {
+          "src": "/assets/logos-wnba/phoenix-mercury-logo.svg",
+          "alt": "Phoenix Mercury Logo"
         },
-        {
-          "title": "The Purple Palace (a nickname for the arena they play in)",
-          "url": "https://en.wikipedia.org/wiki/Mortgage_Matchup_Center"
-        }
-      ]
-    }
-  },
+        "colors": {
+          "color1": "#6937AF",
+          "color2": "#CB6015",
+          "color3": "#B1B3B3"
+        },
+        "courtColors": {
+          "main": "#6937AF",
+          "lines": "#CB6015",
+          "accent": "#B1B3B3"
+        },
+        "logos": [
+          {
+            "markType": "main-mark",
+            "title": "Original Logo - Phoenix Mercury",
+            "year": 1997,
+            "src": "/team_popups/logos/phoenix-mercury-logo.svg",
+            "alt": "Original Logo - Phoenix Mercury"
+          },
+          {
+            "markType": "alt-mark",
+            "title": "Original Alt Logo - Phoenix Mercury",
+            "year": 1997,
+            "src": "/team_popups/logos/phx_mercury_up_alt_logo.webp",
+            "alt": "Original Alt Logo - Phoenix Mercury"
+          },
+          {
+            "markType": "main-mark",
+            "title": "Updated Logo - Phoenix Mercury",
+            "year": 2026,
+            "src": "/team_popups/logos/phx_mercury_up_logo_current.webp",
+            "alt": "Updated Logo - Phoenix Mercury"
+          },
+          {
+            "markType": "alt-mark",
+            "title": "Updated Alt Logo - Phoenix Mercury",
+            "year": 2026,
+            "src": "/team_popups/logos/phx_mercury_up_logo_current_alt.webp",
+            "alt": "Updated Alt Logo - Phoenix Mercury"
+          },
+          {
+            "markType": "alt-mark",
+            "title": "Updated Alt Logo 2 - Phoenix Mercury",
+            "src": "/team_popups/logos/phz_mercury_up_logo.webp",
+            "alt": "Updated Alt Logo 2 - Phoenix Mercury"
+          }
+        ]
+      },
+      "history": {
+        "formerTeamCode": null,
+        "relocatedFrom": null,
+        "relocatedTo": null
+      },
+      "championshipYears": [
+        2007,
+        2009,
+        2014
+      ],
+      "meta": {
+        "favorite": true,
+        "notes": "Cheryl Miller was head coach of the Mercury for the first WNBA season in 1997.\n            (reggie millr is her brother)",
+        "links": [
+          {
+            "title": "Wiki",
+            "url": "https://en.wikipedia.org/wiki/Phoenix_Mercury"
+          },
+          {
+            "title": "The Purple Palace (a nickname for the arena they play in)",
+            "url": "https://en.wikipedia.org/wiki/Mortgage_Matchup_Center"
+          }
+        ]
+      }
+    },
     "WAS_MYSTICS": {
       "teamCode": "WAS_MYSTICS",
       "franchiseId": "MYSTICS_FRANCHISE",
@@ -497,7 +561,37 @@
           "main": "#702F8A",
           "lines": "#FFC72C",
           "accent": "#00B398"
-        }
+        },
+        "logos": [
+          {
+            "markType": "main-mark",
+            "title": "Original Logo - Los Angeles Sparks",
+            "year": 1997,
+            "src": "/team_popups/logos/los-angeles-sparks-logo.svg",
+            "alt": "Original Logo - Los Angeles Sparks"
+          },
+          {
+            "markType": "alt-mark",
+            "title": "Original Alt Logo - Los Angeles Sparks",
+            "year": 1997,
+            "src": "/team_popups/logos/los_sparks_og_alt_logo.webp",
+            "alt": "Original Alt Logo - Los Angeles Sparks"
+          },
+          {
+            "markType": "main-mark",
+            "title": "Updated Logo - Los Angeles Sparks",
+            "year": 2021,
+            "src": "/team_popups/logos/los_sparks_up_logo.webp",
+            "alt": "Updated Logo - Los Angeles Sparks"
+          },
+          {
+            "markType": "alt-mark",
+            "title": "Updated Alt Logo - Los Angeles Sparks",
+            "year": 2021,
+            "src": "/team_popups/logos/los_sparks_up_logo_alt.webp",
+            "alt": "Updated Alt Logo - Los Angeles Sparks"
+          }
+        ]
       },
       "history": {
         "formerTeamCode": null,
@@ -510,7 +604,14 @@
         2016
       ],
       "meta": {
-        "favorite": false
+        "favorite": false,
+        "notes": "",
+        "links": [
+          {
+            "title": "Los Angeles Sparks Wiki",
+            "url": "https://en.wikipedia.org/wiki/Los_Angeles_Sparks"
+          }
+        ]
       }
     },
     "SEA_STORM": {
@@ -726,70 +827,70 @@
         "favorite": false
       }
     },
-  "CHA_STING": {
-    "teamCode": "CHA_STING",
-    "franchiseId": "STING_FRANCHISE",
-    "name": {
-      "full": "Charlotte Sting",
-      "city": "Charlotte",
-      "mascot": "Sting",
-      "short": "Sting"
-    },
-    "status": {
-      "isActive": false,
-      "isOriginalTeam": true,
-      "founded": 1997,
-      "ended": 2006,
-      "endType": "folded"
-    },
-    "league": {
-      "conference": "east"
-    },
-    "location": {
-      "market": "Charlotte",
-      "state": "North Carolina",
-      "city": "Charlotte",
-      "arena": null
-    },
-    "branding": {
-      "slug": "charlotte-sting",
-      "logo": {
-        "src": "/assets/logos-wnba/charlotte-sting-logo.svg",
-        "alt": "Charlotte Sting Logo"
+    "CHA_STING": {
+      "teamCode": "CHA_STING",
+      "franchiseId": "STING_FRANCHISE",
+      "name": {
+        "full": "Charlotte Sting",
+        "city": "Charlotte",
+        "mascot": "Sting",
+        "short": "Sting"
       },
-      "colors": {
-        "color1": "#00778B",
-        "color2": "#280071",
-        "color3": "#DC4405"
+      "status": {
+        "isActive": false,
+        "isOriginalTeam": true,
+        "founded": 1997,
+        "ended": 2006,
+        "endType": "folded"
       },
-      "courtColors": {
-        "main": "#00778B",
-        "lines": "#280071",
-        "accent": "#DC4405"
+      "league": {
+        "conference": "east"
       },
-      "logos": [
-        {
-          "markType": "main-mark",
-          "title": "OG logo",
-          "year": 1997,
-          "src": "/team_popups/logos/CharlotteSting_og_logo.png",
-          "alt": "CHarlotte Sting OG logo",
-          "sourceLink": "CHA_STING WIKI page"
-        }
-      ]
+      "location": {
+        "market": "Charlotte",
+        "state": "North Carolina",
+        "city": "Charlotte",
+        "arena": null
+      },
+      "branding": {
+        "slug": "charlotte-sting",
+        "logo": {
+          "src": "/assets/logos-wnba/charlotte-sting-logo.svg",
+          "alt": "Charlotte Sting Logo"
+        },
+        "colors": {
+          "color1": "#00778B",
+          "color2": "#280071",
+          "color3": "#DC4405"
+        },
+        "courtColors": {
+          "main": "#00778B",
+          "lines": "#280071",
+          "accent": "#DC4405"
+        },
+        "logos": [
+          {
+            "markType": "main-mark",
+            "title": "OG logo",
+            "year": 1997,
+            "src": "/team_popups/logos/CharlotteSting_og_logo.png",
+            "alt": "CHarlotte Sting OG logo",
+            "sourceLink": "CHA_STING WIKI page"
+          }
+        ]
+      },
+      "history": {
+        "formerTeamCode": null,
+        "relocatedFrom": null,
+        "relocatedTo": null
+      },
+      "championshipYears": [],
+      "meta": {
+        "favorite": false,
+        "notes": "",
+        "links": []
+      }
     },
-    "history": {
-      "formerTeamCode": null,
-      "relocatedFrom": null,
-      "relocatedTo": null
-    },
-    "championshipYears": [],
-    "meta": {
-      "favorite": false,
-      "notes": "",
-      "links": []
-    }
-  },
     "CLE_ROCKERS": {
       "teamCode": "CLE_ROCKERS",
       "franchiseId": "ROCKERS_FRANCHISE",
@@ -830,7 +931,16 @@
           "main": "#009FDF",
           "lines": "#8D9093",
           "accent": "#DC4405"
-        }
+        },
+        "logos": [
+          {
+            "markType": "main-mark",
+            "title": "OG Logo",
+            "year": 1997,
+            "src": "/team_popups/logos/ClevelandRockers_OG_mm.png",
+            "alt": "Rockers OG Logo"
+          }
+        ]
       },
       "history": {
         "formerTeamCode": null,
@@ -839,7 +949,9 @@
       },
       "championshipYears": [],
       "meta": {
-        "favorite": false
+        "favorite": false,
+        "notes": "",
+        "links": []
       }
     },
     "HOU_COMETS": {
@@ -1310,7 +1422,16 @@
           "main": "#753BBD",
           "lines": "#00A9E0",
           "accent": "#753BBD"
-        }
+        },
+        "logos": [
+          {
+            "markType": "main-mark",
+            "title": "OG Logo",
+            "year": 1997,
+            "src": "/team_popups/logos/UTA_STARZZ_og_logo.png",
+            "alt": "Starzz Og Logo"
+          }
+        ]
       },
       "history": {
         "formerTeamCode": null,
@@ -1319,7 +1440,9 @@
       },
       "championshipYears": [],
       "meta": {
-        "favorite": false
+        "favorite": false,
+        "notes": "",
+        "links": []
       }
     },
     "SA_SILVER_STARS": {
@@ -1362,7 +1485,16 @@
           "main": "#010101",
           "lines": "#FFFFFF",
           "accent": "#8D9093"
-        }
+        },
+        "logos": [
+          {
+            "markType": "main-mark",
+            "title": "San Antonio Stars OG Logo",
+            "year": 2003,
+            "src": "/team_popups/logos/SA_Silver_stars_og_logo.png",
+            "alt": "San Antonio Stars OG Logo"
+          }
+        ]
       },
       "history": {
         "formerTeamCode": "UTA_STARZZ",
@@ -1371,7 +1503,9 @@
       },
       "championshipYears": [],
       "meta": {
-        "favorite": false
+        "favorite": false,
+        "notes": "",
+        "links": []
       }
     },
     "SA_STARS": {
@@ -1414,7 +1548,16 @@
           "main": "#010101",
           "lines": "#FFFFFF",
           "accent": "#8D9093"
-        }
+        },
+        "logos": [
+          {
+            "markType": "main-mark",
+            "title": "San Antonio Stars OG Logo",
+            "year": 2014,
+            "src": "/team_popups/logos/SA_STARS_OG_LOGO.png",
+            "alt": "San Antonio Stars OG Logo"
+          }
+        ]
       },
       "history": {
         "formerTeamCode": "SA_SILVER_STARS",
@@ -1423,7 +1566,9 @@
       },
       "championshipYears": [],
       "meta": {
-        "favorite": false
+        "favorite": false,
+        "notes": "",
+        "links": []
       }
     },
     "TOR_TEMPO": {

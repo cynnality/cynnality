@@ -5,161 +5,123 @@
     ================================================= -->
 
     <header class="team-profile-header">
-
-        <h1>Teamloc Teamname</h1>
-
-        <p>yyyy – yyyy</p>
-
     </header>
-
 
     <!-- ================================================
          TEAM DETAILS
     ================================================= -->
 
-    <section class="team-profile-details">
-
-        <dl>
-
-            <dt>Location</dt>
-            <dd>city, state</dd>
-
-            <dt>first season</dt>
-            <dd>yyyy</dd>
-
-            <dt>conference</dt>
-            <dd>west/east</dd>
-
-        </dl>
-
-    </section>
-
+     <section class="team-profile-details">
+          <dl>
+               <div>
+                    <dt>Location</dt>
+                    <dd data-team-field="location.city"></dd>
+               </div>
+               <div>
+                    <dt>Conference</dt>
+                    <dd data-team-field="league.conference"></dd>
+               </div>
+               <div>
+                    <dt>Arena</dt>
+                    <dd data-team-field="location.arena"></dd>
+               </div>
+               <div>
+                    <dt>Founded</dt>
+                    <dd data-team-field="status.founded"></dd>
+               </div>
+          </dl>
+     </section>
 
     <!-- ================================================
-         TEAM HISTORY
+         TEAM HISTORY (MANUALLY AUTHORED)
     ================================================= -->
 
     <section class="team-profile-history">
-
-        <h2>Team History</h2>
-
-        <p>
-            detail about when/how team started
-        </p>
-
-        <p>
-            detai about team accomplishments (playoff appearences // champ titles)
-        </p>
-
     </section>
-
 
     <!-- ================================================
          LOGO HISTORY
     ================================================= -->
 
-<section class="team-profile-logos">
+    <section class="team-profile-logos">
 
-    <h2>Logo History</h2>
+        <h2>Logo History</h2>
 
-    <div class="team-logo-history">
-
-        <div class="team-logo-entry">
-
-            <img
-                class="team-logo"
-                src="/team_popups/logos/atlanta-dream-logo.svg"
-                alt="Atlanta Dream original logo"
-            >
-
-            <p>yyyy – yyyy</p>
-
+        <div class="team-logo-history"
+             data-team-render="logos">
         </div>
-        
-        <div class="team-color-palette">
-            <div class="team-color-entry">
-                <div class="team-color-swatch"
 
-                     style="background-color: #C8102E;">
-
-                </div>
-                <p>Red</p>
-                <p>#C8102E</p>
-            </div>
-
-            <div class="team-color-entry">
-                <div class="team-color-swatch"
-
-                     style="background-color: #418FDE;">
-
-                </div>
-                <p>Blue</p>
-                <p>#418FDE</p>
-            </div>
-
-            <div class="team-color-entry">
-                <div class="team-color-swatch"
-
-                     style="background-color: #000000;">
-
-                </div>
-                <p>Black</p>
-                <p>#000000</p>
-
-            </div>
-        </div>
-    </div>
-
-</section>
+    </section>
 
 
     <!-- ================================================
          TEAM COLORS
     ================================================= -->
 
+    <section class="team-profile-colors">
+
+        <h2>Team Colors</h2>
+
+        <div class="team-color-palette"
+             data-team-render="colors">
+        </div>
+
+    </section>
+
 
     <!-- ================================================
-         NOTABLE PLAYERS
+         COURT COLORS
     ================================================= -->
 
+    <section class="team-profile-court-colors">
+    </section>
+
+
+    <!-- ================================================
+         CHAMPIONSHIPS
+    ================================================= -->
+
+    <section class="team-profile-championships">
+
+        <h2>Championships</h2>
+
+        <div class="team-championship-years"
+             data-team-render="championshipYears">
+        </div>
+
+    </section>
+
+
+    <!-- ================================================
+         NOTABLE PLAYERS (MANUALLY AUTHORED)
+    ================================================= -->
     <section class="team-profile-players">
-
-        <h2>Notable Players (if needed)</h2>
-
-        <ul>
-            <li>NAME NAME</li>
-        </ul>
-
     </section>
 
-
     <!-- ================================================
-         NOTABLE COACHES
+         NOTABLE COACHES (MANUALLY AUTHORED)
     ================================================= -->
-
     <section class="team-profile-coaches">
-
-        <h2>Coaches (?)</h2>
-
-        <ul>
-            <li>NAME NAME</li>
-        </ul>
     </section>
 
+    <!-- ================================================
+         NOTES FROM JSON
+    ================================================= -->
+    <section class="team-profile-notes">
+        <h2>Notes</h2>
+        <div class="team-notes"
+             data-team-field="meta.notes">
+        </div>
+    </section>
 
     <!-- ================================================
-         ADDITIONAL INFORMATION
+         LINKS FROM JSON
     ================================================= -->
-
-    <section class="team-profile-additional">
-
-        <h2>Additional Info</h2>
-
-        <p>
-            interesting things ? 
-            links to "linked" franchises (transfers//relocations)
-        </p>
-
+    <section class="team-profile-links">
+        <h2>Links</h2>
+        <div class="team-links"
+             data-team-render="links">
+        </div>
     </section>
 
 </div>

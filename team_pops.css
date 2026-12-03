@@ -28,7 +28,7 @@
 }
 
 .team-color-swatch {
-    width: 60px;
+    width: 180px;
     height: 60px;
     border: 2px solid #000;
 }
@@ -53,8 +53,8 @@
 }
 
 .team-logo.alt-mark {
-    width: 120px;
-    height: 120px;
+    width: 200px;
+    height: 200px;
     object-fit: contain;
 }
 
@@ -91,4 +91,46 @@
 
 #teamPopupContent {
     padding:20px;
+}
+
+.team-profile-details dl {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+    margin: 0;
+}
+
+.team-profile-details dl > div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.team-profile-details dt {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.team-profile-details dd {
+    margin: 0;
+    font-size: 16px;
+}
+
+.team-championship-years {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+.team-championship-year {
+    font-size: 20px;
+    font-weight: 700;
+    padding: 6px 12px;
+    border: 2px solid #111;
 }

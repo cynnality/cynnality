@@ -9,7 +9,7 @@ p {
 
 body {
   margin: 0;
-  padding: 32px;
+  padding: 20px;
   font-family: "Chivo Mono", monospace;
   background: #ffffff;
   color: #111;
@@ -27,8 +27,8 @@ body {
 
 .tool-wrap {
     display: flex;
-    gap: 24px;
-    margin: 24px;
+    gap: 16px;
+    margin: 12px;
     justify-content: space-between;
 }
 
@@ -45,7 +45,8 @@ h1 {
 
 .panel-group {
   display: flex;
-  gap: 24px;
+  gap: 12px;
+  align-items: flex-start;
 }
 
 .panel {
@@ -55,30 +56,33 @@ h1 {
   border: 3px solid #111;
   border-radius: 4px;
   padding: 6px;
-  margin-bottom: 24px;
+  margin-bottom: 12px;
 }
 
 .panel.mini {
-    width: 60%
+    flex: 1;
+    width: auto;
+    min-width: 0;
 }
 
-.panel.input > h2 {
+.panel.input .panel-header h2 {
   cursor: pointer;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 8px;
 }
 
-.panel.input > h2::after {
+.panel.input .panel-header h2::after {
   content: "−";
   font-family: "Chivo Mono", monospace;
 }
 
-.panel.input.collapsed > h2::after {
+.panel.input.collapsed .panel-header h2::after {
   content: "+";
 }
 
-.panel.input.collapsed > *:not(h2) {
+.panel.input.collapsed > *:not(.panel-header) {
   display: none;
 }
 
@@ -100,13 +104,13 @@ h1 {
   justify-content: space-between;
   align-items: center;
   border-bottom: 2px solid #111;
-  margin-bottom: 14px;
+  margin-bottom: 8px;
 }
 
-.panel-header h2 {
+.panel .panel-header h2 {
   border-bottom: 0;
   margin: 0;
-  padding-bottom: 8px;
+  padding-bottom: 4px;
 }
 
 .edit-toggle {
@@ -157,7 +161,7 @@ h1 {
   text-transform: uppercase;
   letter-spacing: 0.04em;
   border-bottom: 2px solid #111;
-  padding-bottom: 8px;
+  padding-bottom: 4px;
 }
 
 .sub-panel {
@@ -395,4 +399,115 @@ li {
 #teamLogosPanel button[hidden],
 #teamMetaPanel button[hidden] {
     display: none;
+}
+
+/* =========================================
+   COMPACT INPUT PANELS
+   ========================================= */
+
+.panel.input.mini .item {
+    margin: 4px;
+    padding: 8px;
+    gap: 6px;
+    min-width: 0;
+}
+
+.panel.mini input,
+.panel.mini select {
+    padding: 5px 8px;
+    min-width: 0;
+}
+
+.panel.mini .status-card-group {
+    gap: 6px;
+    margin: 4px 0;
+    min-height: 0;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.panel.mini .status-card span {
+    padding: 4px 8px;
+}
+
+.panel.mini .edit-toggle span {
+    padding: 3px 8px;
+}
+
+.panel.mini .panel-header {
+    margin-bottom: 6px;
+}
+
+#founded,
+#ended,
+#championshipYear {
+    width: 160px;
+    max-width: 100%;
+}
+
+#nameShort {
+    width: 220px;
+    max-width: 100%;
+}
+
+.panel.mini #cityStateInput {
+    flex: 1 1 100%;
+    min-width: 0;
+}
+
+.panel.mini > input + input {
+    margin-top: 6px;
+}
+
+#championshipYearsList {
+    margin: 4px 0;
+}
+
+#championshipYearsList li {
+    margin: 3px 0;
+}
+
+/* =========================================
+   LOGO ENTRY IMAGE PREVIEWS
+   ========================================= */
+
+#teamLogosList {
+    padding-left: 0;
+    list-style: none;
+}
+
+#teamLogosList li {
+    display: grid;
+    grid-template-columns: 100px minmax(0, 1fr);
+    align-items: center;
+    column-gap: 12px;
+    row-gap: 6px;
+}
+
+.logo-entry-preview {
+    display: block;
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    grid-column: 1;
+    grid-row: 1 / 3;
+}
+
+#teamLogosList li > span {
+    grid-column: 2;
+}
+
+#teamLogosList .collection-entry-actions {
+    grid-column: 2;
+    margin-top: 0;
+}
+
+/* Keep entries without an image from reserving preview space. */
+#teamLogosList li:not(:has(.logo-entry-preview)) {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+#teamLogosList li:not(:has(.logo-entry-preview)) > span,
+#teamLogosList li:not(:has(.logo-entry-preview)) > .collection-entry-actions {
+    grid-column: 1;
 }
